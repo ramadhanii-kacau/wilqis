@@ -47,13 +47,15 @@ const MUSIC_TRACKS = [
    Ganti caption (keterangan foto) di setiap baris.               */
 const GALLERY_PHOTOS = [
   { file: "img1.jpeg", caption: "wildan bersama teman duduknya." },  // ← GANTI CAPTION
-  { file: "img2.jpeg", caption: "forever my favorite" },
-  { file: "img3.jpeg", caption: "my favorite person" },
+  { file: "img2.jpeg", caption: "forever my favorite." },
+  { file: "img3.jpeg", caption: "my favorite person." },
   { file: "img4.jpeg", caption: "wildan di bungkam GOLEM!!." },
   { file: "img5.jpeg", caption: "pertamakali ngikut trend ml." },
-  { file: "img6.jpeg", caption: "bucin di lobby epep kala itu" },
-  // { file: "img7.jpeg", caption: "if i could relive literally any moment, i'd pick us every single time." },
-  // { file: "img8.jpeg", caption: "still my favorite person, like, always and forever." },
+  { file: "img6.jpeg", caption: "bucin di lobby epep kala itu." },
+  { file: "fb1.jpeg", caption: "a little walk, a memory that stays." },
+  { file: "fb2.jpeg", caption: "somehow, your hand feels like home." },
+  { file: "fb3.jpeg", caption: "if time could pause, i'd choose this moment." },
+  { file: "fb4.jpeg", caption: "my favorite kind of ordinary." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
